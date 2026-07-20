@@ -1845,8 +1845,8 @@ function deleteLog(id) {
 // විෂය අනුව පාට වෙනස් කරන්න (Badge colors)
 function getSubjectClass(subject) {
     if (subject === 'ICT') return 'bg-primary text-white';
-    if (subject === 'SFT') return 'bg-warning text-dark';
-    if (subject === 'ET') return 'bg-success text-white';
+    if (subject === 'ECON') return 'bg-warning text-dark';
+    if (subject === 'Accounting') return 'bg-success text-white';
     return 'bg-secondary';
 }
 
@@ -1942,8 +1942,8 @@ function updateAnalyticsPage(todayData) {
                 labels: ['Today'],
                 datasets: [
                     { label: 'ICT', data: [ict], backgroundColor: '#4facfe', borderRadius: 10 },
-                    { label: 'SFT', data: [sft], backgroundColor: '#f6d365', borderRadius: 10 },
-                    { label: 'ET', data: [et], backgroundColor: '#667eea', borderRadius: 10 }
+                    { label: 'ECON', data: [sft], backgroundColor: '#f6d365', borderRadius: 10 },
+                    { label: 'Accounting', data: [et], backgroundColor: '#667eea', borderRadius: 10 }
                 ]
             },
             options: { 
